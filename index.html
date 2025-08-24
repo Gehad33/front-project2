@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    
+    <title>Clothing Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    
+    <header class="top-bar">
+      <ul class="top-links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+
+      <div class="top-right">
+        <ul class="top-texts">
+          <li><a href="#">My Wishlist</a></li>
+          <li><a href="#">Track Your Order</a></li>
+        </ul>
+        <ul class="top-icons">
+          <li>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+
+    <nav class="main-navbar">
+      <div class="logo">
+        <img src="images/logo.jpeg" alt="Logo" class="logo-img" />
+        Capital <span> Shop </span>
+      </div>
+
+      <ul class="main-menu">
+        <li><a href="#" class="slow-box">Home</a></li>
+        <li><a href="#" class="slow-box">Men</a></li>
+        <li><a href="#" class="slow-box">Women</a></li>
+        <li><a href="#" class="slow-box">Baby Collection</a></li>
+     <li class="dropdown">
+  <a href="#" class="slow-box">
+    Pages <i class="fas fa-chevron-down"></i>
+  </a>
+  <div class="dropdown-menu">
+    <div class="dropdown-column">
+      <h4>Pages</h4>
+      <a href="#">Login</a>
+      <a href="#">Cart</a>
+      <a href="#">Product Details</a>
+      <a href="#">Product Checkout</a>
+    </div>
+    <div class="dropdown-column">
+      <h4>Blog</h4>
+      <a href="#">Element</a>
+      <a href="#">Blog Details</a>
+    </div>
+  </div>
+</li>
+
+        </li>
+        <li><a href="#" class="slow-box">Contact</a></li>
+      </ul>
+
+      <ul class="main-icons">
+        <li class="search-icon">
+          <a href="#"><i class="fas fa-search"></i></a>
+        </li>
+        <li>
+          <a href="#"><i class="far fa-user"></i></a>
+        </li>
+        <li class="cart-icon">
+          <a href="#">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-badge">2</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <!-- Top Offer Bar -->
+    <div class="top-offer-bar">
+      <p>
+        Sale Up To 50% Biggest Discounts. Hurry! Limited Period Offer
+        <a href="#" class="offer-link">Shop Now</a>
+      </p>
+    </div>
+    <!-- Hero Section  -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <p class="hero-sale">Fashion Sale</p>
+        <h1 class="hero-title">Minimal Menz Style</h1>
+        <p class="hero-desc">
+          Consectetur adipisicing elit. Laborum fuga incidunt laboriosam
+          voluptas iure, delectus dignissimos facilis neque nulla earum.
+        </p>
+        <a href="#" class="hero-btn">SHOP NOW</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/person-removebg-preview.png" alt="Man Fashion" />
+      </div>
+    </section>
+    <section class="categories">
+      <div class="category">
+        <img src="images/men.jpeg" alt="Men's Fashion" />
+        <div class="overlay">
+          <h3>Men's Fashion</h3>
+          <a href="#" class="shop-now">Shop Now</a>
+        </div>
+      </div>
+
+      <div class="category">
+        <img src="images/women.jpeg" alt="Women's Fashion" />
+        <div class="overlay">
+          <h3>Women's Fashion</h3>
+          <a href="#" class="shop-now">Shop Now</a>
+        </div>
+      </div>
+
+      <div class="category">
+        <img src="images/ch.jpeg" alt="Baby Fashion" />
+        <div class="overlay">
+          <h3>Baby Fashion</h3>
+          <a href="#" class="shop-now">Shop Now</a>
+        </div>
+      </div>
+    </section>
+    <section class="trending">
+      <div class="trending-header">
+        <h2>Trending This Week</h2>
+        <ul>
+          <li class="active">Baby</li>
+          <li>Women</li>
+          <li>Man</li>
+          <li>Fashion</li>
+        </ul>
+      </div>
+      <hr class="underline" />
+
+    
+      <button class="arrow left">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="arrow right">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <div class="product-grid">
+        <!-- Product Card 1 -->
+        <div class="product-card">
+          <div class="flip-box">
+            <div class="flip-box-front">
+              <img src="images/1.jpeg" alt="Product 1" />
+            </div>
+            <div class="flip-box-back">
+              <img src="images/2.jpeg" alt="Back Image" />
+            </div>
+            <div class="icons">
+              <a href="#"><i class="fa-solid fa-heart"></i></a>
+              <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+              <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>T-shirt</h3>
+            <p>
+              <span class="old-price">$150</span>
+              <span class="new-price">$99</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="product-card">
+          <div class="flip-box">
+            <div class="flip-box-front">
+              <img src="images/3.jpeg" alt="Product 2" />
+            </div>
+            <div class="flip-box-back">
+              <img src="images/2.jpeg" alt="Back Image" />
+            </div>
+            <div class="icons">
+              <a href="#"><i class="fa-solid fa-heart"></i></a>
+              <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+              <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Plofer</h3>
+            <p>
+              <span class="old-price">$200</span>
+              <span class="new-price">$120</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Product Card 3 -->
+        <div class="product-card">
+          <div class="flip-box">
+            <div class="flip-box-front">
+              <img src="images/4.jpeg" alt="Product 3" />
+            </div>
+            <div class="flip-box-back">
+              <img src="images/2.jpeg" alt="Back Image" />
+            </div>
+            <div class="icons">
+              <a href="#"><i class="fa-solid fa-heart"></i></a>
+              <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+              <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Jacket</h3>
+            <p>
+              <span class="old-price">$170</span>
+              <span class="new-price">$110</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Product Card 4 -->
+        <div class="product-card">
+          <div class="flip-box">
+            <div class="flip-box-front">
+              <img src="images/5.jpeg" alt="Product 4" />
+            </div>
+            <div class="flip-box-back">
+              <img src="images/2.jpeg" alt="Back Image" />
+            </div>
+            <div class="icons">
+              <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+              <a href="#"><i class="fa-solid fa-heart"></i></a>
+              <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Cashmere</h3>
+            <p>
+              <span class="old-price">$140</span>
+              <span class="new-price">$90</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial">
+      <h2>Customer Testimonial</h2>
+      <div class="testimonial-container">
+       
+        <div class="testimonial-slide active">
+          <p>
+            Everybody is different, which is why we offer styles for every body.
+            Laborum fuga incidunt laboriosam voluptas iure, delectus dignissimos
+            facilis neque nulla earum.
+          </p>
+          <div class="author">
+            <img src="images/per2.jpeg" alt="Customer 1" />
+            <div>
+              <h3>Petey Cruiser</h3>
+              <span>Designer at Colorlib</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-slide">
+          <p>
+            I love this shop! The quality is top-notch, delivery is always fast,
+            and the support team is super friendly.
+          </p>
+          <div class="author">
+            <img src="images/user2.jpg" alt="Customer 2" />
+            <div>
+              <h3>Anna Smith</h3>
+              <span>Marketing Expert</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-slide">
+          <p>
+            One of the best shopping experiences I've had online. Highly
+            recommend for fashion lovers.
+          </p>
+          <div class="author">
+            <img src="images/per2.jpeg" alt="Customer 3" />
+            <div>
+              <h3>John Doe</h3>
+              <span>Entrepreneur</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="testimonial-arrow left">
+          <a href="#"><i class="fa-solid fa-chevron-left"></i></a>
+        </button>
+        <button class="testimonial-arrow right">
+          <a href="#"> <i class="fa-solid fa-chevron-right"></i></a>
+        </button>
+      </div>
+    </section>
+
+    <section class="products">
+      <h2>You May Like</h2>
+
+      <button class="arrow left"><i class="fa fa-chevron-left"></i></button>
+      <button class="arrow right"><i class="fa fa-chevron-right"></i></button>
+
+      <div class="product-grid">
+      
+        <div class="product-card">
+          <div class="image-box">
+            <img src="images/11d.jpg" alt="Product" />
+            <div class="overlay-img">
+              <img src="images/oad.jpg" alt="Overlay" />
+            </div>
+            <div class="icons">
+              <span class="icon"><i class="fa fa-shopping-cart"></i></span>
+              <span class="icon"><i class="fa fa-heart"></i></span>
+              <span class="icon"><i class="fa fa-search"></i></span>
+            </div>
+          </div>
+          <h3 class="product-title">skirt + Bag</h3>
+          <p class="price">$99.99 <span>$120.00</span></p>
+        </div>
+
+        <!-- المنتج 2 -->
+        <div class="product-card">
+          <div class="image-box">
+            <img src="images/22.jpg" alt="Product" />
+            <div class="overlay-img">
+              <img src="images/2ي.jpg" alt="Overlay" />
+            </div>
+            <div class="icons">
+              <span class="icon"><i class="fa fa-shopping-cart"></i></span>
+              <span class="icon"><i class="fa fa-heart"></i></span>
+              <span class="icon"><i class="fa fa-search"></i></span>
+            </div>
+          </div>
+          <h3 class="product-title">shirt + Bag</h3>
+          <p class="price">$99.99 <span>$120.00</span></p>
+        </div>
+
+        <!-- المنتج 3 -->
+        <div class="product-card">
+          <div class="image-box">
+            <img src="images/33s.jpg" alt="Product" />
+            <div class="overlay-img">
+              <img src="images/3d.jpg" alt="Overlay" />
+            </div>
+            <div class="icons">
+              <span class="icon"><i class="fa fa-shopping-cart"></i></span>
+              <span class="icon"><i class="fa fa-heart"></i></span>
+              <span class="icon"><i class="fa fa-search"></i></span>
+            </div>
+          </div>
+          <h3 class="product-title">Cashmere + Bag</h3>
+          <p class="price">$99.99 <span>$120.00</span></p>
+        </div>
+
+        <!-- المنتج 4 -->
+        <div class="product-card">
+          <div class="image-box">
+            <img src="images/44d.jpg" alt="Product" />
+            <div class="overlay-img">
+              <img src="images/dd.jpg" alt="Overlay" />
+            </div>
+            <div class="icons">
+              <span class="icon"
+                ><i class="fa-solid fa-cart-shopping"></i
+              ></span>
+              <span class="icon"><i class="fa-solid fa-heart"></i></span>
+              <span class="icon"
+                ><i class="fa-solid fa-magnifying-glass"></i
+              ></span>
+            </div>
+          </div>
+          <h3 class="product-title">bag + Bag</h3>
+          <p class="price">$99.99 <span>$120.00</span></p>
+        </div>
+      </div>
+    </section>
+    <section class="news">
+      <h2>Latest News</h2>
+      <div class="news-container">
+        <div class="news-card">
+          <div class="img-box">
+            <img src="images/oad.jpg" alt="" />
+          </div>
+          <div class="news-content">
+            <p class="category">Fashion Tips</p>
+            <h3 class="title">What Curling Irons Are The Best Ones</h3>
+            <p class="desc">
+              Consectetur adipisicing elit. Laborum fuga incidunt laboriosam
+              voluptas iure, delectus..
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+
+        <div class="news-card">
+          <div class="img-box">
+            <img src="images/44d.jpg" alt="" />
+          </div>
+          <div class="news-content">
+            <p class="category">Fashion Tips</p>
+            <h3 class="title">What Curling Irons Are The Best Ones</h3>
+            <p class="desc">
+              Consectetur adipisicing elit. Laborum fuga incidunt laboriosam
+              voluptas iure, delectus..
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+
+        <div class="news-card">
+          <div class="img-box">
+            <img src="images/33s.jpg" alt="" />
+          </div>
+          <div class="news-content">
+            <p class="category">Fashion Tips</p>
+            <h3 class="title">What Curling Irons Are The Best Ones</h3>
+            <p class="desc">
+              Consectetur adipisicing elit. Laborum fuga incidunt laboriosam
+              voluptas iure, delectus..
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="features">
+      <div class="feature-box">
+        <span class="icon">
+          <i class="fas fa-truck light"></i>
+          <i class="fas fa-truck dark"></i>
+        </span>
+        <h3>Fast & Free Delivery</h3>
+        <p>Free delivery on all orders</p>
+      </div>
+
+      <div class="feature-box">
+        <span class="icon">
+          <i class="fas fa-credit-card light"></i>
+          <i class="fas fa-credit-card dark"></i>
+        </span>
+        <h3>Secure Payment</h3>
+        <p>Free delivery on all orders</p>
+      </div>
+
+      <div class="feature-box">
+        <span class="icon">
+          <i class="fas fa-money-bill light"></i>
+          <i class="fas fa-money-bill dark"></i>
+        </span>
+        <h3>Money Back Guarantee</h3>
+        <p>Free delivery on all orders</p>
+      </div>
+
+      <div class="feature-box">
+        <span class="icon">
+          <i class="fas fa-headset light"></i>
+          <i class="fas fa-headset dark"></i>
+        </span>
+        <h3>Online Support</h3>
+        <p>Free delivery on all orders</p>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+
+    <footer class="footer">
+      
+      <div class="newsletter">
+        <div class="newsletter-text">
+          <h2>Subscribe Newsletter</h2>
+          <p>Subscribe newsletter to get 5% on all products.</p>
+        </div>
+
+        <form>
+          <input
+            type="email"
+            placeholder="Enter Your Email"
+            name="email"
+            autocomplete="email"
+            required
+          />
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-content">
+        <div class="logo">
+          <img src="images/logo.jpeg" alt="Capital Shop Logo" />
+          <span>Capital Shop</span>
+        </div>
+        <div>
+          <h3>Shop Men</h3>
+          <p>Clothing Fashion</p>
+          <p>Winter</p>
+          <p>Summer</p>
+          <p>Formal</p>
+          <p>Casual</p>
+        </div>
+        <div>
+          <h3>Shop Women</h3>
+          <p>Clothing Fashion</p>
+          <p>Winter</p>
+          <p>Summer</p>
+          <p>Formal</p>
+          <p>Casual</p>
+        </div>
+        <div>
+          <h3>Baby Collection</h3>
+          <p>Clothing Fashion</p>
+          <p>Winter</p>
+          <p>Summer</p>
+          <p>Formal</p>
+          <p>Casual</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <p>Track Your Order</p>
+          <p>Support</p>
+          <p>FAQ</p>
+          <p>Carrier</p>
+          <p>About</p>
+          <p>Contact Us</p>
+        </div>
+      </div>
+
+    
+      <div class="footer-bottom">
+        <p>
+          Copyright © 2023 All rights reserved | This template is made with
+          <span class="heart">❤</span> by
+          <a href="#">Colorlib</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
